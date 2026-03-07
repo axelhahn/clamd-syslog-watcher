@@ -21,11 +21,11 @@ It shows FOUND infections on terminal. If the found file is new then it sends a 
 
 HELP:
 It is a cyclic watcher into journalctl and scans for clamd messages.
-On detection it shows the log lines on termimal amd sends a list of
+On detection it shows the log lines on terminal and sends a list of
 infected files to the desktop using 'notify-send'.
 
-The script writes a log with mothly log files with 1st occurance
-per infecte file. See subdir ./log/infections__*.txt
+The script writes a log with monthly log files with 1st occurrence
+per infected file. See subdir ./logs/infections__*.txt
 
 PARAMETERS:
     -h|--help     show this help
@@ -54,7 +54,7 @@ When I simulate a virus detection (using the eicar test file) it will be shown i
 
 ![Screenshot](docs/images/screenshot_virus_detected.png)
 
-Any 1st detection of a new (probaly) infected file will be shown as notification:
+Any 1st detection of a new (probably) infected file will be shown as notification:
 
 ![Screenshot](docs/images/screenshot_notification.png)
 
@@ -63,6 +63,6 @@ Any 1st detection of a new (probaly) infected file will be shown as notification
 In the subdir "logs" a file named ``infections_[YEAR]-[MONTH].txt`` will be created.
 
 ```txt
-$ cat log/infections__23-09.txt 
+$ cat logs/infections__23-09.txt 
 Sep 06 18:32:45 linux-pc clamd[570]: Wed Sep  6 18:32:45 2023 -> /home/axel/Downloads/eicar.com.txt: Win.Test.EICAR_HDB-1 FOUND
 ```
